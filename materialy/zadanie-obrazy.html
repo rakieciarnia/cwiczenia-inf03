@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edycja obrazów</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            text-align: center;
+            margin: 20px;
+        }
+
+        .siatka {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .blok {
+            border: 1px solid #ccc;
+            padding: 15px;
+        }
+
+        .blok img {
+            width: 100%;
+            height: auto;
+            display: block;
+            margin-bottom: 12px;
+        }
+
+        .kontrolki {
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Edycja obrazów</h1>
+    </header>
+
+    <main class="siatka">
+        <section class="blok">
+            <img src="kotek.jpg" alt="Kotek" id="img1">
+            <div class="kontrolki">
+                <label><input type="radio" name="efekt" value="blur" id="radioBlur"> Blur</label>
+                <label><input type="radio" name="efekt" value="sepia" id="radioSepia"> Sepia</label>
+                <label><input type="radio" name="efekt" value="negatyw" id="radioNegatyw"> Negatyw</label>
+            </div>
+            <div class="kontrolki">
+                <button type="button" id="btnEfekt">Zastosuj</button>
+            </div>
+        </section>
+
+        <section class="blok">
+            <img src="kotek.jpg" alt="Kotek" id="img2">
+            <div class="kontrolki">
+                <button type="button" id="btnKolor">Kolorowy</button>
+                <button type="button" id="btnCzB">Czarno-biały</button>
+            </div>
+        </section>
+
+        <section class="blok">
+            <img src="kotek.jpg" alt="Kotek" id="img3">
+            <div class="kontrolki">
+                <label for="suwakPrzezroczystosc">Przezroczystość:</label><br>
+                <input type="range" id="suwakPrzezroczystosc" min="0" max="100" value="100">
+            </div>
+            <div class="kontrolki">
+                <button type="button" id="btnPrzezroczystosc">Zastosuj</button>
+            </div>
+        </section>
+
+        <section class="blok">
+            <img src="kotek.jpg" alt="Kotek" id="img4">
+            <div class="kontrolki">
+                <label for="suwakJasnosc">Jasność:</label><br>
+                <input type="range" id="suwakJasnosc" min="0" max="250" value="100">
+            </div>
+            <div class="kontrolki">
+                <button type="button" id="btnJasnosc">Zastosuj</button>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Tu wpisz swój skrypt
+    </script>
+
+</body>
+</html>
